@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>25:00 - Odaklan</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="mode-focus">
+  <main class="container">
+    <header>
+      <h1>Odaklanma Sayacı</h1>
+      <div class="stats">
+        Tamamlanan Seans: <span id="session-count">0</span>
+      </div>
+    </header>
+
+    <div class="modes">
+      <button class="mode-btn active" data-mode="focus" data-time="25">Odaklan (25 dk)</button>
+      <button class="mode-btn" data-mode="short" data-time="5">Kısa Mola (5 dk)</button>
+      <button class="mode-btn" data-mode="long" data-time="15">Uzun Mola (15 dk)</button>
+    </div>
+
+    <div class="timer-display" id="timer">25:00</div>
+
+    <div class="controls">
+      <button id="start-btn" class="primary">Başlat</button>
+      <button id="pause-btn" class="secondary" disabled>Duraklat</button>
+      <button id="reset-btn" class="secondary">Sıfırla</button>
+    </div>
+
+    <section class="tasks-section">
+      <h2>Çalışma Görevleri</h2>
+      <form id="task-form">
+        <input type="text" id="task-input" placeholder="Şu an ne üzerinde çalışıyorsun?" required />
+        <button type="submit">Ekle</button>
+      </form>
+      <ul id="task-list"></ul>
+    </section>
+
+    <footer>
+      <p>Zeynep Nehir Zor tarafından yapıldı</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
